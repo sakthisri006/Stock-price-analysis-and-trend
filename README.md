@@ -1,4 +1,5 @@
 # Stock Price Analysis and Trend
+**Intern ID:** CIS996
 
 A Python-based financial data analysis and trend detection tool that fetches historical stock market data, computes technical indicators, identifies market trends, and generates visual reports.
 
