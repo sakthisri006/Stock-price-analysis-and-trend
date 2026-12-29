@@ -19,5 +19,5 @@ A Python-based financial data analysis and trend detection tool that fetches his
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/stock-price-analysis-trend.git](https://github.com/YOUR_USERNAME/stock-price-analysis-trend.git)
+   git clone [https://github.com/sakthisri006/Stock-price-analysis-and-trend](https://github.com/sakthisri006/Stock-price-analysis-and-trend)
    cd stock-price-analysis-trend
